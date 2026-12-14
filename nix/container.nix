@@ -29,7 +29,13 @@ pkgs.dockerTools.buildLayeredImage {
   '';
 
   config = {
-    Entrypoint = [ "${entrypoint}" ];
+    # tini as PID 1 reaps orphaned zombies and forwards signals.
+    # Not catatonit 0.2.1: it leaves SIGTSTP/SIGTTIN/SIGTTOU blocked in its child.
+    Entrypoint = [
+      "${pkgs.tini}/bin/tini"
+      "--"
+      "${entrypoint}"
+    ];
     Cmd = [ "/bin/bash" ];
     WorkingDir = "/work";
     Env = [

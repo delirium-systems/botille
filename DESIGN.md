@@ -166,8 +166,9 @@ flake.nix                 → thin orchestrator wiring modules together
 6. Podman drops `CAP_NET_ADMIN`/`NET_RAW` and starts the container process
 6b. OCI `poststart` hooks fire: ACCEPT rule for the container's own IP (enables pasta port forwarding), and if `--host-port` was used, ACCEPT rules for the gateway on those TCP ports
 7. Entrypoint registers image store paths in the Nix DB and pins a GC root
+   - The entrypoint runs under tini as PID 1, which reaps orphaned zombie processes and forwards signals to the command.
 8. User lands in a shell with `claude`, `gemini`, `copilot`, `opencode`, `pi`, `nix`, `git` on `$PATH`, working dir `/work`
-8. On exit, file changes persist in host `cwd`; home directory and nix store persist in volumes
+9. On exit, file changes persist in host `cwd`; home directory and nix store persist in volumes
 
 ## Volume Layout
 
