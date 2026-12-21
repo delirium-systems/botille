@@ -116,11 +116,11 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1797827212,
-        "narHash": "sha256-kH3yOaAsoMD9OuveGpuv0q1bkbr73Rfu18eJtKN04ws=",
+        "lastModified": 1797888459,
+        "narHash": "sha256-S5uWyCFRFRBqWBnMzXKg226vEY7vcYSn3ymN93lRANg=",
         "owner": "numtide",
         "repo": "llm-agents.nix",
-        "rev": "0514d242fe44cc40c30fc344e2084b05e8ec04fc",
+        "rev": "fb0cee8cff03ba725e87e53aea634445878877ee",
         "type": "github"
       },
       "original": {
@@ -230,11 +230,11 @@
         "uv2nix": "uv2nix"
       },
       "locked": {
-        "lastModified": 1797284442,
-        "narHash": "sha256-scwfYPX+BNbWXEdqkOawM/3/uzzm20l0W1L//ctgGQc=",
+        "lastModified": 1797883317,
+        "narHash": "sha256-eJnCMeHuJ98YhajS3MvR9ZpcPfQZ0uEP1EA+68PjkdU=",
         "owner": "oraios",
         "repo": "serena",
-        "rev": "15c49a362957deeb31adacabe482ec1e32b1667c",
+        "rev": "caf53f910d600985103a658ca20c32e5be1dc249",
         "type": "github"
       },
       "original": {
